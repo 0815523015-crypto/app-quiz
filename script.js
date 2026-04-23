@@ -12,14 +12,33 @@ console.log("Script started");
 */
 
 // TODO: Create an array of objects to store the questions, options, and answer
+let questions = [
+    {
+        question: "What is the capital of Arizona?",
+        option1: "Phoenix",
+        option2: "Tucson",
+        option3: "denver",
+        option4: "Santa Fe",
+        answer: "Phoenix"
+    },
 
+    {
+        question: "What is 20 + 20 + 20 + 77?",
+        option1: "67",
+        option2: "420",
+        option3: "69",
+        option4: "47",
+        answer: "67"
+    }
+];
 // TODO: Declare an empty array that will hold the user's answers
 
 // TODO: Declare a variable to keep track of which question (index) we are on
+let qIndex = 0;
 
 function showNextQuestion() {
     // TODO: Get the current question
-    
+    let question = questions[qIndex];    
     // TODO: Set the text of the question element
 
     // TODO: Set the text of each option element
