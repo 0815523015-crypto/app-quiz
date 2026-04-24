@@ -33,12 +33,17 @@ let questions = [
 ];
 // TODO: Declare an empty array that will hold the user's answers
 
+
 // TODO: Declare a variable to keep track of which question (index) we are on
 let qIndex = 0;
 
 function showNextQuestion() {
     // TODO: Get the current question
     let question = questions[qIndex];    
+    console.log(question);
+
+    let questionElem = document.getElementById("question");
+    questionElem.innerText = question.question;
     // TODO: Set the text of the question element
 
     // TODO: Set the text of each option element
@@ -57,13 +62,30 @@ function submitAnswer(event) {
     let option4 = document.getElementById("option4");
 
     // TODO: Get the current question
+    let question = questions[qIndex];
 
     // TODO: Use a conditional (if/else-if) to check which option was clicked and push the option text into the userAnswer array
+    if (option1.checked){
+        userAnswers.push(question.option1);
+    }
 
+    else if (option2.checked) {
+        userAnswers.push(question.option2);
+    }
+
+    else if (option3.checked) {
+        userAnswers.push(question.option3);
+    }
+
+    else if (option4.checked) {
+        userAnswers.push(question.option4);
+    }
+    
+    }
     // TODO: Add one to the question index
 
     // TODO: Load the next question
-}
+
 
 function checkAnswers() {
     // TODO: Iterate through the user answers array and count how many are correct
